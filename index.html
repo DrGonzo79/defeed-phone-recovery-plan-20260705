@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Defeed — Phone Recovery Cohorts</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><strong>Defeed</strong><a href="docs/PRD.md">PRD</a><a href="docs/GTM.md">GTM</a><a href="docs/OFFICE_HOURS.md">Diagnostic</a></nav>
+    <div class="hero-grid">
+      <section>
+        <p class="eyebrow">Eight-week recovery cohorts for compulsive scrolling</p>
+        <h1>People beat the feed together.</h1>
+        <p class="lead">Defeed sits between $5 blocker apps people override and $500 private coaching most people cannot afford: small-group recovery, daily peer accountability, optional screen-time proof, and alumni continuity.</p>
+        <div class="actions"><a class="button" href="#cohort">View cohort dashboard</a><a class="button ghost" href="#pricing">See offer ladder</a></div>
+      </section>
+      <aside class="phone-card" aria-label="Mobile check-in mockup">
+        <div class="phone-top"></div>
+        <h3>Daily Check-in</h3>
+        <p>Day 17 · Maya R.</p>
+        <label>Urge level <span id="urgeValue">6</span>/10</label>
+        <input id="urge" type="range" min="1" max="10" value="6" />
+        <button id="relapseBtn">Log honest relapse</button>
+        <div class="streak">12 day check-in streak · 31% lower night scroll</div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="metrics" id="signals">
+      <div><span>9/10</span><p>Opportunity</p></div>
+      <div><span>8/10</span><p>Problem pain</p></div>
+      <div><span>1.6K</span><p>"Stop phone addiction" volume</p></div>
+      <div><span>+233%</span><p>Keyword growth</p></div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">The wedge</p>
+        <h2>For people who already failed with blockers.</h2>
+        <p>The product starts as a facilitated service. Cohort one runs with Slack, Zoom, Stripe, intake forms, and a lightweight dashboard. Software only automates the loop once users prove they will pay, show up, tell the truth, and graduate.</p>
+      </div>
+      <div class="ladder" id="pricing">
+        <h3>Offer ladder</h3>
+        <ol>
+          <li><b>Free</b> — Digital Detox Guide</li>
+          <li><b>$99</b> — 4-week starter program</li>
+          <li><b>$199</b> — 8-week recovery cohort</li>
+          <li><b>$39/mo</b> — alumni accountability</li>
+          <li><b>$10K/yr</b> — corporate wellness pilot</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section dashboard" id="cohort">
+      <div class="section-head">
+        <p class="eyebrow">Facilitator command center</p>
+        <h2>Cohort health, not vanity analytics.</h2>
+      </div>
+      <div class="dash-grid">
+        <div class="panel wide">
+          <h3>Cohort Alpha · Week 3</h3>
+          <div class="progress"><span style="width:78%"></span></div>
+          <p>78% weekly check-in adherence · target 70%</p>
+          <canvas id="chart" width="640" height="220" aria-label="Cohort progress chart"></canvas>
+        </div>
+        <div class="panel alert">
+          <h3>At-risk members</h3>
+          <ul>
+            <li><b>Leo</b> missed 3 check-ins after high urge score</li>
+            <li><b>Nina</b> relapsed twice during bedtime window</li>
+            <li><b>Sam</b> stopped sharing screen-time data</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Interventions working</h3>
+          <p class="big">42%</p><p>lower relapse after "phone outside bedroom" pledge + buddy DM.</p>
+        </div>
+        <div class="panel">
+          <h3>Graduation forecast</h3>
+          <p class="big">8/10</p><p>on pace to finish all eight weeks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cards">
+      <article><h3>Trigger Map</h3><p>Each member names their highest-risk contexts: bedtime, loneliness, work avoidance, conflict, boredom, or dopamine crash.</p></article>
+      <article><h3>Relapse Plan</h3><p>Relapse is treated as data. Members pre-commit to a recovery action and a peer message instead of disappearing.</p></article>
+      <article><h3>Alumni Loop</h3><p>Graduates move into $39/month continuity groups, creating recurring revenue and a growing story library.</p></article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Public build-plan prototype. Market data and estimates are illustrative. Source: public Ideabrowser idea page.</p>
+    <p><a href="research/notes.md">Research notes</a> · <a href="docs/CEO_REVIEW.md">CEO Review</a> · <a href="docs/ARCHITECTURE.md">Architecture</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
